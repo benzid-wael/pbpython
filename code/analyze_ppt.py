@@ -7,6 +7,8 @@ shows the various layouts and placeholders in the template.
 """
 
 from __future__ import print_function
+import utils.transport
+import utils.session
 from pptx import Presentation
 import argparse
 
